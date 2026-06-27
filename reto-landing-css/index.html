@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso de CSS Visual &mdash; Domina la Cascada</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ==========================================================
+         SECCIÓN HERO
+         ========================================================== -->
+    <section class="hero">
+        <div class="hero__content">
+            <p class="hero__eyebrow">Curso intensivo &middot; 100% práctico</p>
+            <h1 class="hero__title">Domina CSS desde la cascada hasta el último píxel</h1>
+            <p class="hero__subtitle">
+                Aprende a controlar colores, gradientes, variables y conflictos de estilos
+                como lo hacen los equipos de front-end profesionales.
+            </p>
+            <a href="#inscripcion" class="boton boton--primario">Quiero inscribirme</a>
+        </div>
+    </section>
+
+    <!-- ==========================================================
+         SECCIÓN BENEFICIOS
+         ========================================================== -->
+    <section class="beneficios">
+        <h2 class="beneficios__titulo">¿Qué vas a lograr?</h2>
+
+        <div class="beneficios__grid">
+            <div class="tarjeta">
+                <h3 class="tarjeta__titulo">Cascada sin misterios</h3>
+                <p class="tarjeta__texto">
+                    Entiende exactamente por qué una regla gana sobre otra y deja de
+                    pelear con estilos que "no se aplican".
+                </p>
+            </div>
+
+            <!-- Caso de cascada comentado: esta tarjeta usa .tarjeta--destacada,
+                 que sobrescribe el fondo definido por la regla general .tarjeta
+                 gracias a tener mayor especificidad (dos clases en vez de una). -->
+            <div class="tarjeta tarjeta--destacada">
+                <h3 class="tarjeta__titulo">Variables y mantenibilidad</h3>
+                <p class="tarjeta__texto">
+                    Centraliza tus colores con variables CSS y actualiza toda
+                    tu interfaz cambiando un solo valor.
+                </p>
+            </div>
+
+            <div class="tarjeta">
+                <h3 class="tarjeta__titulo">Fondos y transparencias</h3>
+                <p class="tarjeta__texto">
+                    Diferencia cuándo usar <code>opacity</code> y cuándo un fondo
+                    con canal alfa para lograr el efecto visual correcto.
+                </p>
+            </div>
+        </div>
+
+        <!-- Bloque con opacity: todo el contenido (fondo + texto) se atenúa -->
+        <div class="aviso aviso--opacity">
+            <p>Cupos limitados &mdash; bloque con <code>opacity: 0.6</code></p>
+        </div>
+
+        <!-- Bloque con fondo de canal alfa: el texto permanece 100% legible -->
+        <div class="aviso aviso--alfa">
+            <p>Próxima cohorte: 14 de julio &mdash; fondo con <code>rgba()</code></p>
+        </div>
+    </section>
+
+    <!-- ==========================================================
+         SECCIÓN LLAMADO A LA ACCIÓN
+         ========================================================== -->
+    <section class="cta" id="inscripcion">
+        <div class="cta__card">
+            <h2 class="cta__titulo">Empieza esta semana</h2>
+            <p class="cta__texto">
+                Cupos limitados para la próxima cohorte. Asegura tu lugar y empieza
+                a construir interfaces con criterio visual real.
+            </p>
+            <a href="#" class="boton boton--secundario">Reservar mi cupo</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>Curso de CSS Visual &middot; Material de práctica para clase 3</p>
+    </footer>
+
+</body>
+</html>

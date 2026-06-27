@@ -1,0 +1,166 @@
+/* ==========================================================
+   VARIABLES GLOBALES
+   Se definen en :root para que estén disponibles en
+   cualquier parte del documento mediante var(--nombre).
+   ========================================================== */
+:root {
+    --color-principal: #1e40af;
+    --color-secundario: #f97316;
+    --color-texto: #ffffff;
+}
+
+/* ==========================================================
+   Estilos generales de la página (no forman parte del
+   laboratorio de cascada, solo dan contexto visual)
+   ========================================================== */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #0f172a;
+    margin: 0;
+    padding: 30px 20px;
+}
+
+header {
+    max-width: 700px;
+    margin: 0 auto 30px auto;
+}
+
+header h1 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #475569;
+}
+
+header code {
+    background-color: #e2e8f0;
+    padding: 2px 5px;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+main {
+    max-width: 700px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* ==========================================================
+   REGLA GENERAL PARA .box
+   Esta es la base: todo elemento con clase "box" parte de
+   aquí (color de texto, margen, padding, etc.).
+   ========================================================== */
+.box {
+    background-color: blue;
+    color: var(--color-texto);
+    margin: 0;
+    padding: 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.box small {
+    font-weight: 400;
+    font-size: 12px;
+    opacity: 0.85;
+}
+
+/* ==========================================================
+   CASO 1: CONFLICTO DE CASCADA
+   Tres reglas distintas intentan definir background-color
+   para el mismo elemento (<div class="box featured">):
+     1) .box            -> background-color: blue;
+     2) .featured       -> background-color: orange;
+     3) .box.featured   -> background-color: purple;
+   ¿Quién gana? La especificidad de un selector se mide en
+   (IDs, clases, elementos). Las tres reglas anteriores son
+   solo de clases, pero ".box.featured" tiene DOS clases en
+   el selector, mientras que ".box" y ".featured" tienen
+   solo UNA. Mayor especificidad gana, sin importar el orden
+   en que aparezcan en el archivo.
+   GANADOR: .box.featured -> el fondo final es "purple".
+   ========================================================== */
+.featured {
+    background-color: orange;
+}
+
+.box.featured {
+    background-color: purple;
+}
+
+/* ==========================================================
+   CASO 2: OPACITY vs FONDO CON CANAL ALFA
+   - "opacity" afecta a TODO el elemento (fondo, texto,
+     bordes, sombras...) como si fuera una capa de vidrio
+     esmerilado sobre todo el bloque.
+   - Un fondo con canal alfa (rgba o rgb / %) SOLO hace
+     transparente el color de fondo; el texto y los bordes
+     mantienen su opacidad normal y siguen siendo legibles.
+   ========================================================== */
+.transparent {
+    background-color: rgb(15 23 42 / 50%); /* fondo con canal alfa: solo el fondo es transparente */
+    opacity: 0.85; /* además se le aplica opacity a todo el bloque, para comparar el efecto combinado */
+}
+
+/* ==========================================================
+   CASO 3: USO DE VARIABLES CSS CON var()
+   En lugar de escribir un color fijo, este bloque consume
+   las variables definidas en :root. Si en el futuro se
+   cambia --color-secundario en un solo lugar, este bloque
+   (y cualquier otro que use la misma variable) se actualiza
+   automáticamente sin tocar más código.
+   ========================================================== */
+.variable {
+    background-color: var(--color-principal);
+    border: 4px solid var(--color-secundario);
+    color: var(--color-texto);
+}
+
+/* ==========================================================
+   Comparación lado a lado: opacity vs canal alfa
+   ========================================================== */
+.comparacion {
+    display: flex;
+    gap: 16px;
+    margin-top: 10px;
+}
+
+.muestra {
+    flex: 1;
+    padding: 18px;
+    border-radius: 8px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.muestra p {
+    margin: 0 0 6px 0;
+    font-weight: 700;
+}
+
+.muestra span {
+    font-size: 12px;
+    display: block;
+}
+
+/* Aquí opacity reduce TODO: fondo y texto se ven igual de "lavados" */
+.muestra--opacity {
+    background-color: #1e40af;
+    opacity: 0.5;
+}
+
+/* Aquí solo el fondo lleva transparencia (canal alfa);
+   el texto permanece 100% legible y opaco */
+.muestra--alfa {
+    background-color: rgba(30, 64, 175, 0.5);
+}

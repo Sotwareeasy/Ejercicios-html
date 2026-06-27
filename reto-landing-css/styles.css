@@ -1,0 +1,244 @@
+/* ==========================================================
+   VARIABLES GLOBALES (mínimo 3, según el reto)
+   ========================================================== */
+:root {
+    --color-fondo-oscuro: #111827;
+    --color-acento: #f97316;
+    --color-acento-suave: #fdba74;
+    --color-texto-claro: #f9fafb;
+    --color-texto-muted: #9ca3af;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: var(--color-texto-claro);
+    background-color: var(--color-fondo-oscuro);
+}
+
+code {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 0.9em;
+}
+
+/* ==========================================================
+   SECCIÓN HERO
+   Combina linear-gradient() + background-image decorativa,
+   con su tamaño, posición y repetición definidos.
+   ========================================================== */
+.hero {
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 24px;
+    text-align: center;
+
+    background-color: var(--color-fondo-oscuro);
+    background-image:
+        linear-gradient(135deg, #111827 0%, #1f2937 45%, #7c2d12 100%),
+        url("https://www.transparenttextures.com/patterns/diagonal-stripes.png");
+    background-size: cover, 120px 120px;
+    background-position: center, top left;
+    background-repeat: no-repeat, repeat;
+}
+
+.hero__content {
+    max-width: 620px;
+}
+
+.hero__eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-size: 12px;
+    color: var(--color-acento-suave);
+    margin-bottom: 12px;
+}
+
+.hero__title {
+    font-size: 38px;
+    line-height: 1.2;
+    margin: 0 0 16px 0;
+}
+
+.hero__subtitle {
+    font-size: 16px;
+    color: var(--color-texto-muted);
+    margin-bottom: 28px;
+    line-height: 1.6;
+}
+
+/* ==========================================================
+   BOTONES
+   ========================================================== */
+.boton {
+    display: inline-block;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 14px 30px;
+    border-radius: 999px;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.boton--primario {
+    background-color: var(--color-acento);
+    color: #111827;
+}
+
+.boton--primario:hover {
+    background-color: var(--color-acento-suave);
+    transform: translateY(-2px);
+}
+
+.boton--secundario {
+    background-color: var(--color-texto-claro);
+    color: var(--color-fondo-oscuro);
+}
+
+.boton--secundario:hover {
+    background-color: var(--color-acento-suave);
+    transform: translateY(-2px);
+}
+
+/* ==========================================================
+   SECCIÓN BENEFICIOS
+   ========================================================== */
+.beneficios {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 70px 24px;
+}
+
+.beneficios__titulo {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 36px;
+}
+
+.beneficios__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+/* Regla general para todas las tarjetas de beneficio */
+.tarjeta {
+    background-color: #1f2937;
+    border-radius: 12px;
+    padding: 24px;
+}
+
+/* ==========================================================
+   CASO DE CASCADA (comentado, como pide el reto):
+   ".tarjeta" define background-color: #1f2937 (1 clase).
+   ".tarjeta--destacada" tiene también 1 clase, pero al
+   aparecer DESPUÉS en el archivo y tener la MISMA
+   especificidad que ".tarjeta", la cascada se resuelve por
+   ORDEN: la última regla declarada gana. Por eso esta
+   tarjeta termina con fondo en gradiente y no con el fondo
+   gris de la regla general.
+   ========================================================== */
+.tarjeta--destacada {
+    background-image: linear-gradient(160deg, #7c2d12, #f97316);
+}
+
+.tarjeta__titulo {
+    font-size: 17px;
+    margin: 0 0 10px 0;
+}
+
+.tarjeta__texto {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--color-texto-muted);
+    margin: 0;
+}
+
+.tarjeta--destacada .tarjeta__texto {
+    color: #ffedd5; /* se ajusta el color de texto para mantener legibilidad sobre el gradiente */
+}
+
+/* ==========================================================
+   AVISOS: opacity vs fondo con canal alfa
+   ========================================================== */
+.aviso {
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin-bottom: 14px;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* opacity afecta TODO el bloque: fondo y texto se ven atenuados por igual */
+.aviso--opacity {
+    background-color: var(--color-acento);
+    color: #111827;
+    opacity: 0.6;
+}
+
+/* fondo con canal alfa: solo el fondo es transparente, el texto sigue 100% nítido */
+.aviso--alfa {
+    background-color: rgba(249, 115, 22, 0.25);
+    color: var(--color-texto-claro);
+    border: 1px solid rgba(249, 115, 22, 0.4);
+}
+
+/* ==========================================================
+   SECCIÓN CTA (llamado a la acción)
+   ========================================================== */
+.cta {
+    padding: 70px 24px;
+    display: flex;
+    justify-content: center;
+}
+
+.cta__card {
+    max-width: 560px;
+    text-align: center;
+    background-color: #1f2937;
+    border-radius: 16px;
+    padding: 48px 36px;
+}
+
+.cta__titulo {
+    font-size: 24px;
+    margin: 0 0 12px 0;
+}
+
+.cta__texto {
+    font-size: 14px;
+    color: var(--color-texto-muted);
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+/* ==========================================================
+   FOOTER
+   ========================================================== */
+.footer {
+    text-align: center;
+    padding: 24px;
+    font-size: 12px;
+    color: var(--color-texto-muted);
+}
+
+/* ==========================================================
+   RESPONSIVO
+   ========================================================== */
+@media (max-width: 768px) {
+    .beneficios__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero__title {
+        font-size: 28px;
+    }
+}

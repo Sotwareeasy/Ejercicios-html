@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratorio de Cascada, Variables y Opacidad</title>
+    <link rel="stylesheet" href="laboratorio.css">
+</head>
+<body>
+
+    <header>
+        <h1>Laboratorio de Cascada, Variables y Opacidad</h1>
+        <p>
+            Cada caja muestra un comportamiento distinto de CSS: conflicto de reglas (cascada),
+            uso de variables con <code>var()</code>, y la diferencia entre <code>opacity</code>
+            y un fondo con canal alfa. Lee los comentarios en <code>laboratorio.css</code>
+            para entender por qué gana cada regla.
+        </p>
+    </header>
+
+    <main>
+        <div class="box">
+            Box básica
+            <small>Solo la regla general <code>.box</code></small>
+        </div>
+
+        <div class="box featured">
+            Box + featured
+            <small>Conflicto: <code>.box</code> vs <code>.featured</code> vs <code>.box.featured</code></small>
+        </div>
+
+        <div class="box transparent">
+            Box transparent
+            <small><code>opacity</code> vs fondo con canal alfa</small>
+        </div>
+
+        <div class="box variable">
+            Box variable
+            <small>Usa <code>var(--color-secundario)</code></small>
+        </div>
+
+        <div class="comparacion">
+            <div class="muestra muestra--opacity">
+                <p>opacity: 0.5</p>
+                <span>Todo el bloque (fondo + texto + borde) se vuelve transparente.</span>
+            </div>
+            <div class="muestra muestra--alfa">
+                <p>rgba(0, 0, 0, 0.5)</p>
+                <span>Solo el fondo es transparente; el texto sigue 100% opaco.</span>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
