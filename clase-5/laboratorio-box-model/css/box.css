@@ -1,0 +1,99 @@
+/* ==========================================================
+   ESTILOS BASE PARA TODOS LOS BLOQUES
+   ========================================================== */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 30px;
+}
+
+.box {
+    width: 320px;
+    background-color: #dfe9f5;
+    margin-bottom: 20px;
+}
+
+/* ==========================================================
+   1. CONTENT
+   Caja base, sin padding ni border extra. Solo se ve el
+   contenido dentro del ancho fijo definido arriba.
+   ========================================================== */
+.box--content {
+    padding: 0;
+    border: none;
+}
+
+/* ==========================================================
+   2. PADDING
+   El padding agranda el espacio interno entre el borde
+   de la caja y su contenido, sin afectar el contenido en si.
+   ========================================================== */
+.box--padding {
+    padding: 40px;
+}
+
+/* ==========================================================
+   3. BORDER
+   El border se dibuja alrededor del padding y el contenido,
+   sumando su grosor al tamano total de la caja.
+   ========================================================== */
+.box--border {
+    padding: 15px;
+    border: 6px solid #2980b9;
+}
+
+/* ==========================================================
+   4. MARGIN
+   El margin es espacio externo: separa esta caja de las
+   cajas vecinas, pero no afecta su tamano interno.
+   ========================================================== */
+.box--margin {
+    padding: 15px;
+    margin: 40px 0;
+    border: 1px solid #ccc;
+}
+
+/* ==========================================================
+   5. BORDER-RADIUS
+   Redondea las esquinas de la caja sin alterar el modelo
+   de caja (content, padding, border siguen igual).
+   ========================================================== */
+.box--radius {
+    padding: 15px;
+    border: 2px solid #8e44ad;
+    border-radius: 25px;
+}
+
+/* ==========================================================
+   6-9. OVERFLOW
+   Se fija una altura menor a la necesaria para el contenido
+   y se compara el comportamiento de cada valor.
+   ========================================================== */
+.box--overflow-visible,
+.box--overflow-hidden,
+.box--overflow-scroll,
+.box--overflow-auto {
+    height: 90px;
+    padding: 12px;
+    border: 1px solid #999;
+}
+
+/* visible: el contenido se sale de la caja sin recortarse */
+.box--overflow-visible {
+    overflow: visible;
+}
+
+/* hidden: el contenido que sobra se recorta y desaparece */
+.box--overflow-hidden {
+    overflow: hidden;
+}
+
+/* scroll: siempre muestra barra de desplazamiento */
+.box--overflow-scroll {
+    overflow: scroll;
+}
+
+/* auto: la barra de desplazamiento aparece solo si hace falta */
+.box--overflow-auto {
+    overflow: auto;
+}

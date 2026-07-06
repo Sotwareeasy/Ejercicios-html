@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratorio del Modelo de Cajas</title>
+    <link rel="stylesheet" href="css/box.css">
+</head>
+<body>
+
+    <h1>Laboratorio del Modelo de Cajas</h1>
+
+    <div class="box box--content">
+        <h2>Content</h2>
+        <p>Esta caja solo muestra el contenido base, sin relleno ni borde adicional.</p>
+    </div>
+
+    <div class="box box--padding">
+        <h2>Padding</h2>
+        <p>Esta caja tiene un padding amplio, separando el texto de sus bordes.</p>
+    </div>
+
+    <div class="box box--border">
+        <h2>Border</h2>
+        <p>Esta caja demuestra un borde grueso y de color visible.</p>
+    </div>
+
+    <div class="box box--margin">
+        <h2>Margin</h2>
+        <p>Esta caja tiene un margen amplio que la separa de las demas.</p>
+    </div>
+
+    <div class="box box--radius">
+        <h2>Border-radius</h2>
+        <p>Esta caja tiene las esquinas redondeadas.</p>
+    </div>
+
+    <div class="box box--overflow-visible">
+        <h2>Overflow: visible</h2>
+        <p>Este contenido es intencionalmente largo para desbordar el contenedor y observar como "visible" permite que el texto se salga del limite de la caja sin recortarse ni generar barras de desplazamiento.</p>
+    </div>
+
+    <div class="box box--overflow-hidden">
+        <h2>Overflow: hidden</h2>
+        <p>Este contenido es intencionalmente largo para desbordar el contenedor y observar como "hidden" recorta el texto que sobrepasa el limite de la caja, ocultandolo por completo.</p>
+    </div>
+
+    <div class="box box--overflow-scroll">
+        <h2>Overflow: scroll</h2>
+        <p>Este contenido es intencionalmente largo para desbordar el contenedor y observar como "scroll" agrega siempre barras de desplazamiento, incluso si el contenido cabe.</p>
+    </div>
+
+    <div class="box box--overflow-auto">
+        <h2>Overflow: auto</h2>
+        <p>Este contenido es intencionalmente largo para desbordar el contenedor y observar como "auto" agrega barras de desplazamiento unicamente cuando son necesarias.</p>
+    </div>
+
+</body>
+</html>

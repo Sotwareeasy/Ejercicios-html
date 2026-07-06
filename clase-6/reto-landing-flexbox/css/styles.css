@@ -1,0 +1,184 @@
+/* ==========================================================
+   ESTILOS GENERALES
+   Se usan al menos 4 unidades distintas: px, %, rem, vh y vw.
+   ========================================================== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    width: 100%;
+    background-color: #f4f4f4;
+    color: #222;
+}
+
+/* ==========================================================
+   NAVBAR CON FLEXBOX
+   Decision 1: se usa justify-content: space-between para
+   separar la marca de los enlaces sin necesidad de margenes manuales.
+   ========================================================== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1a252f;
+    padding: 1rem 2rem;
+    position: relative; /* referencia para elementos internos si se requieren */
+}
+
+.navbar__brand {
+    color: white;
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+.navbar__list {
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar__list a {
+    color: white;
+    text-decoration: none;
+}
+
+.navbar__list a:hover {
+    color: #f1c40f;
+}
+
+/* ==========================================================
+   HERO
+   Decision 2: se usa una altura basada en vh para que el hero
+   ocupe una proporcion consistente de la pantalla en cualquier
+   dispositivo, sin depender de un alto fijo en pixeles.
+   ========================================================== */
+.hero {
+    height: 70vh;
+    width: 100%;
+    background-color: #2c3e50;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 5vw;
+    box-sizing: border-box;
+}
+
+.hero__title {
+    font-size: 2.5rem;
+    margin: 0.5rem 0;
+    max-width: 700px;
+}
+
+.hero__text {
+    font-size: 1.1rem;
+    color: #d0d7de;
+    margin-bottom: 1.5rem;
+}
+
+.hero__cta {
+    background-color: #27ae60;
+    color: white;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.hero__cta:hover {
+    filter: brightness(1.1);
+}
+
+/* Position relative + absolute dentro del hero */
+.hero__badge-container {
+    position: relative;
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 8px 20px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+.hero__badge {
+    font-size: 0.85rem;
+}
+
+.hero__badge-dot {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    width: 14px;
+    height: 14px;
+    background-color: #e74c3c;
+    border-radius: 50%;
+}
+
+/* ==========================================================
+   GALERIA DE PROYECTOS
+   Decision 3: flex-wrap permite que las tarjetas pasen a una
+   nueva fila automaticamente segun el ancho disponible,
+   evitando la necesidad de media queries para este caso.
+   ========================================================== */
+.gallery {
+    padding: 5vh 5vw;
+}
+
+.gallery__heading {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.gallery__grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 1.5rem;
+}
+
+.gallery__card {
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 1.2rem;
+    width: 28%;
+    min-width: 220px;
+}
+
+.gallery__card h3 {
+    margin-top: 0;
+    color: #2c3e50;
+}
+
+.gallery__card p {
+    color: #555;
+}
+
+/* Order: reorganiza tarjetas sin tocar el HTML */
+.gallery__card--order-first {
+    order: -1;
+}
+
+.gallery__card--order-last {
+    order: 5;
+}
+
+/* ==========================================================
+   BOTON FIJO DE ACCION
+   ========================================================== */
+.fab {
+    position: fixed;
+    right: 2rem;
+    bottom: 2rem;
+    width: 3.5rem;
+    height: 3.5rem;
+    border-radius: 50%;
+    background-color: #e74c3c;
+    color: white;
+    font-size: 1.3rem;
+    border: none;
+    cursor: pointer;
+    z-index: 10;
+}

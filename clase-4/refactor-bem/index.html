@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Refactorizacion con BEM</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <h1>Tarjetas refactorizadas con BEM</h1>
+
+    <!--
+        Antes estas clases eran genericas:
+        box, title, text, button, active
+        Ahora se usa la nomenclatura BEM:
+        Bloque: card
+        Elementos: card__title, card__text, card__button
+        Modificadores: card--featured, card__button--primary
+    -->
+
+    <!-- Bloque: card (tarjeta normal) -->
+    <div class="card">
+        <h2 class="card__title">Curso de HTML basico</h2>
+        <p class="card__text">Aprende la estructura fundamental de una pagina web.</p>
+        <button class="card__button">Ver mas</button>
+    </div>
+
+    <!-- Bloque: card con modificador --featured -->
+    <div class="card card--featured">
+        <h2 class="card__title">Curso de CSS avanzado</h2>
+        <p class="card__text">Domina Flexbox, Grid y animaciones modernas.</p>
+        <button class="card__button card__button--primary">Inscribirme</button>
+    </div>
+
+</body>
+</html>

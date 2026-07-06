@@ -1,0 +1,107 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 40px;
+    line-height: 1.5;
+    color: #222;
+}
+
+/* ==========================================================
+   TARJETA PRINCIPAL
+   Decision de estilo 1: se usa un fondo oscuro con padding
+   generoso para que la tarjeta destaque como cabecera del panel.
+   ========================================================== */
+.panel-card {
+    background-color: #2c3e50;
+    color: white;
+    padding: 25px 30px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    max-width: 700px;
+}
+
+.panel-card__title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin: 0 0 5px 0;
+}
+
+.panel-card__subtitle {
+    font-size: 1.1rem;
+    font-weight: 400;
+    color: #d0d7de;
+    margin: 0 0 15px 0;
+    text-transform: uppercase;
+}
+
+.panel-card__text {
+    font-size: 1rem;
+    text-align: left;
+}
+
+/* ==========================================================
+   TABLA
+   Decision de estilo 2: encabezados con color solido y filas
+   alternadas para mejorar la lectura de datos tabulares.
+   ========================================================== */
+.panel-table {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 800px;
+    background-color: white;
+    margin-bottom: 30px;
+}
+
+.panel-table th,
+.panel-table td {
+    border: 1px solid #ccc;
+    padding: 10px 14px;
+    text-align: left;
+}
+
+.panel-table thead th {
+    background-color: #2980b9;
+    color: white;
+}
+
+.panel-table tbody tr:nth-child(even) {
+    background-color: #f2f6fa;
+}
+
+/* ==========================================================
+   RECOMENDACIONES
+   ========================================================== */
+.panel-recommendations {
+    max-width: 700px;
+    margin-bottom: 30px;
+}
+
+.panel-recommendations__list {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px 40px;
+}
+
+.panel-recommendations__list li {
+    margin-bottom: 8px;
+}
+
+/* ==========================================================
+   SECCION CON OVERFLOW
+   Decision de estilo 3: se limita la altura del contenedor
+   para forzar el uso de overflow y controlar contenido largo.
+   ========================================================== */
+.panel-overflow {
+    max-width: 700px;
+}
+
+.panel-overflow__box {
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 15px 20px;
+    height: 90px;
+    overflow: auto;
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout con Navbar Flexbox</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <h1>Mi Sitio Web</h1>
+    </header>
+
+    <nav class="navbar">
+        <ul class="navbar__list">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="content">
+            <h2>Bienvenido</h2>
+
+            <div class="tag-container">
+                <span class="tag">Nuevo</span>
+                <div class="tag-container__badge">
+                    <span class="tag-container__badge-text">Oferta</span>
+                </div>
+            </div>
+
+            <div class="cards">
+                <div class="card block-demo">Elemento block</div>
+                <div class="card inline-block-demo">Inline-block</div>
+                <div class="card flex-demo">Flex item</div>
+            </div>
+        </section>
+    </main>
+
+    <button class="fab">+</button>
+
+</body>
+</html>

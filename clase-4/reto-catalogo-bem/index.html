@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Catalogo - BEM y Selectores</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header id="catalogo-header">
+        <h1>Mini Catalogo de Cursos</h1>
+        <p>Explora los cursos disponibles usando BEM y buenas practicas CSS.</p>
+    </header>
+
+    <!-- Galeria / lista de tarjetas usando el bloque "catalog" -->
+    <main class="catalog">
+
+        <article class="catalog__card">
+            <span class="catalog__tag">Disponible</span>
+            <h2 class="catalog__title">HTML desde cero</h2>
+            <p class="catalog__text">Aprende a estructurar paginas web con HTML5.</p>
+            <a class="catalog__link" href="https://www.ejemplo.com/html">Ver curso</a>
+        </article>
+
+        <article class="catalog__card catalog__card--featured">
+            <span class="catalog__tag catalog__tag--new">Nuevo</span>
+            <h2 class="catalog__title">CSS y Flexbox</h2>
+            <p class="catalog__text">Domina la maquetacion moderna con CSS.</p>
+            <a class="catalog__link" href="https://www.ejemplo.com/css">Ver curso</a>
+        </article>
+
+        <article class="catalog__card">
+            <span class="catalog__tag">Disponible</span>
+            <h2 class="catalog__title">JavaScript basico</h2>
+            <p class="catalog__text">Introduccion a la logica de programacion web.</p>
+            <a class="catalog__link" href="temario-js.pdf">Descargar temario</a>
+        </article>
+
+        <article class="catalog__card catalog__card--featured">
+            <span class="catalog__tag catalog__tag--new">Nuevo</span>
+            <h2 class="catalog__title">Metodologia BEM</h2>
+            <p class="catalog__text">Organiza tus clases CSS de forma mantenible.</p>
+            <a class="catalog__link" href="https://www.ejemplo.com/bem">Ver curso</a>
+        </article>
+
+    </main>
+
+    <section class="catalog-form">
+        <h2>Suscribete a novedades</h2>
+        <form>
+            <input type="email" placeholder="Tu correo electronico" required>
+            <input type="text" value="Oferta bloqueada" disabled>
+            <button type="submit" class="catalog__button catalog__button--primary">Suscribirme</button>
+        </form>
+    </section>
+
+</body>
+</html>

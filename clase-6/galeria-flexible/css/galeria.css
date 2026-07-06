@@ -1,0 +1,92 @@
+/* ==========================================================
+   ESTILOS BASE (unidades relativas: %, rem, vw, vh)
+   ========================================================== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+.gallery-intro {
+    padding: 5vh 5vw;
+    text-align: center;
+}
+
+.gallery-intro p {
+    color: #555;
+}
+
+/* ==========================================================
+   GALERIA - CONTENEDOR FLEXIBLE
+   ========================================================== */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;              /* permite pasar a nueva linea */
+    justify-content: center;      /* alineacion en el eje principal */
+    align-items: stretch;         /* alineacion en el eje secundario */
+    align-content: flex-start;    /* distribucion de las lineas generadas */
+    gap: 1.5rem;
+    padding: 0 5vw 5vh;
+
+    /* Descomentar para probar otras direcciones:
+       flex-direction: row-reverse;
+       flex-direction: column;
+       flex-direction: column-reverse;
+    */
+    flex-direction: row;
+}
+
+.gallery__card {
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 1.2rem;
+    width: 22%;           /* ancho relativo para permitir el wrap */
+    min-width: 200px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.gallery__card h3 {
+    margin: 0;
+    color: #2c3e50;
+}
+
+.gallery__card p {
+    color: #555;
+    flex-grow: 1;
+}
+
+.gallery__tag {
+    align-self: flex-start;
+    background-color: #eef3f7;
+    color: #2980b9;
+    font-size: 0.8rem;
+    padding: 0.2rem 0.6rem;
+    border-radius: 10px;
+}
+
+.gallery__button {
+    text-align: center;
+    background-color: #27ae60;
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem;
+    border-radius: 6px;
+}
+
+.gallery__button:hover {
+    filter: brightness(1.1);
+}
+
+/* ==========================================================
+   ORDER: modifica el orden visual sin cambiar el HTML
+   ========================================================== */
+.gallery__card--order-first {
+    order: -1;
+}
+
+.gallery__card--order-last {
+    order: 5;
+}

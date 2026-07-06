@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratorio de Selectores</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header id="encabezado-principal">
+        <h1>Laboratorio de Selectores CSS</h1>
+        <p>Practicando selectores, atributos y pseudoclases</p>
+    </header>
+
+    <section class="card-list">
+        <h2>Tarjetas</h2>
+        <div class="card">
+            <h3>Tarjeta uno</h3>
+            <p>Contenido de la primera tarjeta.</p>
+        </div>
+        <div class="card">
+            <h3>Tarjeta dos</h3>
+            <p>Contenido de la segunda tarjeta.</p>
+        </div>
+        <div class="card">
+            <h3>Tarjeta tres</h3>
+            <p>Contenido de la tercera tarjeta.</p>
+        </div>
+    </section>
+
+    <section class="button-group">
+        <h2>Botones</h2>
+        <button class="primary">Guardar</button>
+        <button class="secondary">Cancelar</button>
+        <button disabled>Deshabilitado</button>
+    </section>
+
+    <section class="gallery">
+        <h2>Galeria / Lista</h2>
+        <ul class="gallery-list">
+            <li>Elemento 1</li>
+            <li>Elemento 2</li>
+            <li>Elemento 3</li>
+            <li>Elemento 4</li>
+            <li>Elemento 5</li>
+            <li>Elemento 6</li>
+            <li></li>
+        </ul>
+    </section>
+
+    <section class="form-section">
+        <h2>Formulario</h2>
+        <form>
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre">
+
+            <label for="correo">Correo:</label>
+            <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com">
+
+            <label for="clave">Clave temporal:</label>
+            <input type="text" id="clave" name="clave" value="No editable" disabled>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <section class="links-section">
+        <h2>Enlaces</h2>
+        <ul>
+            <li><a href="https://www.ejemplo.com">Sitio externo seguro</a></li>
+            <li><a href="http://www.otroejemplo.com">Sitio externo sin https</a></li>
+            <li><a href="documento.pdf">Descargar PDF</a></li>
+            <li><a href="#encabezado-principal">Volver arriba</a></li>
+        </ul>
+    </section>
+
+</body>
+</html>

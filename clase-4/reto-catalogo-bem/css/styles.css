@@ -1,0 +1,149 @@
+/* ==========================================================
+   ESTILOS GENERALES
+   ========================================================== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #222;
+}
+
+/* Selector por ID */
+#catalogo-header {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 30px 10px;
+}
+
+/* ==========================================================
+   BLOQUE: catalog (contenedor de tarjetas)
+   ========================================================== */
+.catalog {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 30px;
+}
+
+/* ==========================================================
+   ELEMENTO: catalog__card
+   ========================================================== */
+.catalog__card {
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 20px;
+    width: 250px;
+    position: relative;
+}
+
+/* Pseudoclase: primera tarjeta del catalogo */
+.catalog__card:first-child {
+    border-top: 4px solid #2980b9;
+}
+
+/* Pseudoclase: ultima tarjeta del catalogo */
+.catalog__card:last-child {
+    border-top: 4px solid #8e44ad;
+}
+
+/* Pseudoclase de posicion par */
+.catalog__card:nth-child(even) {
+    background-color: #fbfcf8;
+}
+
+.catalog__title {
+    color: #2c3e50;
+    margin-top: 10px;
+}
+
+.catalog__text {
+    color: #555;
+    line-height: 1.4;
+}
+
+.catalog__tag {
+    display: inline-block;
+    background-color: #bdc3c7;
+    color: #222;
+    font-size: 0.8rem;
+    padding: 3px 8px;
+    border-radius: 12px;
+}
+
+/* Modificador del elemento tag: etiqueta de "nuevo" */
+.catalog__tag--new {
+    background-color: #f1c40f;
+}
+
+/* Selector de atributo: enlaces del catalogo */
+.catalog__link[href] {
+    color: #2980b9;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Enlaces externos seguros (https) */
+.catalog__link[href^="https"]::after {
+    content: " ↗";
+}
+
+/* Enlaces que descargan un PDF */
+.catalog__link[href$=".pdf"] {
+    color: #c0392b;
+}
+
+.catalog__link:hover {
+    text-decoration: underline;
+}
+
+/* ==========================================================
+   MODIFICADOR DEL BLOQUE: tarjeta destacada
+   ========================================================== */
+.catalog__card--featured {
+    border: 2px solid #f1c40f;
+    background-color: #fffdf0;
+}
+
+/* ==========================================================
+   FORMULARIO DE SUSCRIPCION
+   ========================================================== */
+.catalog-form {
+    padding: 0 30px 40px;
+}
+
+.catalog-form form {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+/* Selector de atributo por tipo de campo */
+input[type="email"] {
+    border: 2px solid #2980b9;
+    padding: 8px;
+    border-radius: 5px;
+}
+
+/* Campo deshabilitado */
+input[disabled] {
+    background-color: #eee;
+    color: #999;
+}
+
+.catalog__button {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.catalog__button--primary {
+    background-color: #27ae60;
+    color: white;
+}
+
+.catalog__button--primary:hover {
+    filter: brightness(1.1);
+}
